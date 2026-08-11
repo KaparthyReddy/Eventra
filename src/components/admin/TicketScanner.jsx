@@ -430,6 +430,7 @@ export default function TicketScanner() {
   };
 
   const handleManualCheckIn = (e) => {
+    setScanResult(null);
     e.preventDefault();
     if (!manualTicketId.trim() || !manualAttendeeName.trim() || !manualEventId) {
       toast.error("Please fill in Ticket Code, Attendee Name, and select an Event.");
