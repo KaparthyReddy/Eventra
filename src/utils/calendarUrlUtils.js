@@ -1,3 +1,8 @@
+
+const parseReminderMinutes = (val) => {
+    const num = Number(val);
+    return (!isNaN(num) && num > 0 && Number.isInteger(num)) ? num : null;
+};
 /**
  * @fileoverview calendarUrlUtils.js
  * @module utils/calendarUrlUtils
